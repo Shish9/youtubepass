@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Environment (contains API keys — never commit)
+config/env.ts
+.env
+.env.local
+.env.production
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+android/app/build/
+ios/Pods/
+*.ipa
+*.apk
+*.aab
+
+# Testing
+coverage/
+
+# TypeScript
+*.tsbuildinfo
